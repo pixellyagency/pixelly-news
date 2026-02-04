@@ -4,7 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pixelly News | 8-BIT Terminal</title>
+    
+    <meta name="description" content="Pixelly News: O terminal de notícias em tempo real com visual 8-bit. Acompanhe mercado, tech e ciência em um feed rápido e leve.">
+    <meta name="keywords" content="Pixelly News, notícias, rss, terminal, 8bit, tecnologia, mercado financeiro, feed, news aggregator">
+    <meta name="author" content="Pixelly Agency">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:title" content="Pixelly News | Terminal 8-BIT">
+    <meta property="og:description" content="Acesse as notícias globais em tempo real direto do navegador. Sem anúncios, apenas informação.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://pixellyagency.github.io/pixelly-news/">
+    <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/600px-JavaScript-logo.png">
+
     <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+    
     <style>
         /* --- DESIGN SYSTEM: 8-BIT PIXEL ART --- */
         * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -210,7 +223,7 @@
     </footer>
 
     <script>
-        // O JAVASCRIPT PERMANECE O MESMO DO PROTOCOLO HYDRA ROBUSTO
+        // ENGINE HYDRA V3 (Blindada e Otimizada)
         const HydraNews = {
             feeds: {
                 top: "https://news.google.com/rss?hl=pt-BR&gl=BR&ceid=BR:pt-419",
@@ -234,7 +247,7 @@
                     btn.classList.add('active');
                 }
                 const container = document.getElementById('news-feed');
-                // Loading Retrô com Cursor Piscando
+                
                 container.innerHTML = `
                     <div id="loading-screen">
                         CARREGANDO DADOS VIA SATÉLITE<div class="blink-cursor"></div>
